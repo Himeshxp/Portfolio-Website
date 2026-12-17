@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 480 300" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" color="#a8d8c6">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path opacity=".16" stroke-width="1" d="M0 24V0H24"/></pattern>
+  </defs>
+  <rect width="480" height="300" fill="#20302e" stroke="none"/>
+  <rect width="480" height="300" fill="url(#grid)" stroke="none"/>
+  <path d="M19 24h10m-5-5v10m427-5h10m-5-5v10M19 276h10m-5-5v10m427-5h10m-5-5v10"/>
+  <defs>
+    <g id="arch">
+      <path d="M0 220v-36q0-9 10-14 10 5 10 14v36m-10-49v49M0 188h20"/>
+      <path d="M3 157v-14l7-6 7 6v14Z" fill="currentColor"/>
+    </g>
+    <g id="wing">
+      <path d="M62 220v-93h123v93Zm-5-93v-6h132v6M62 163h123M62 132h123M62 215h123"/>
+      <use xlink:href="#arch" x="71"/><use xlink:href="#arch" x="99"/><use xlink:href="#arch" x="127"/><use xlink:href="#arch" x="155"/>
+      <path d="M70 121V99h16v22M68 99h20Q88 90 78 83 68 90 68 99ZM78 83V73M78 106v8"/>
+    </g>
+  </defs>
+  <circle cx="240" cy="149" r="106" stroke-dasharray="2 5"/>
+  <use xlink:href="#wing"/><use xlink:href="#wing" transform="translate(480) scale(-1 1)"/>
+  <path fill="#20302e" d="M185 220V103h110v117Z"/>
+  <path d="M180 103V97h120v6Zm22-6V86h76v11m-81-11h86c0-28-29-26-43-49-14 23-43 21-43 49Zm43-49V24m-51 86h102v110H189Zm8 110v-48q0-31 43-53 43 22 43 53v48"/>
+  <path d="M205 220v-48q0-26 35-45 35 19 35 45v48Zm12 0v-42h46v42m-23-42v42m-23-42q0-16 23-31 23 15 23 31M46 220h388M62 226h356M180 232h120m-126 6h132"/>
+</svg>

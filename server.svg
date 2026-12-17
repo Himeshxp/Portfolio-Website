@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 500 420" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r=".85" fill="#494940"/>
+    </pattern>
+    <pattern id="vents" width="5" height="24" patternUnits="userSpaceOnUse">
+      <path stroke="#a6a699" stroke-width="1.5" d="M1 2v17"/>
+    </pattern>
+    <g id="unit" stroke="#e1ddce" stroke-width="1.4">
+      <path fill="#282a27" d="M100 110 250 35 400 110 250 185Z"/>
+      <path fill="#20211f" d="M100 110v43l150 75v-43Z"/>
+      <path fill="#191a19" d="M400 110v43l-150 75v-43Z"/>
+      <g transform="matrix(1 .5 0 1 100 110)">
+        <rect x="10" y="9" width="130" height="25" rx="3" stroke="#85867d"/>
+        <g fill="#ff8256" stroke="none">
+          <circle cx="23" cy="21" r="4"/><circle cx="36" cy="21" r="4"/>
+          <path d="M130 17h-25v7h25Z"/>
+        </g>
+        <path d="M53 21h41" stroke-width="3"/>
+      </g>
+      <g transform="matrix(1 -.5 0 1 250 185)">
+        <rect x="18" y="12" width="85" height="21" stroke="none" fill="url(#vents)"/>
+        <circle cx="125" cy="21" r="7"/><path stroke="#ff8256" d="M125 18v6"/>
+      </g>
+    </g>
+    <g id="wire" stroke="#ff8256" stroke-width="1.5">
+      <path d="M170 244 48 305v30l-28 14M157 222 26 287M188 258 72 316v41"/>
+      <g fill="#151615"><circle cx="20" cy="349" r="4"/><circle cx="26" cy="287" r="4"/><circle cx="72" cy="357" r="4"/></g>
+    </g>
+  </defs>
+  <rect width="500" height="420" fill="url(#dots)"/>
+  <use xlink:href="#wire"/><use xlink:href="#wire" transform="translate(500 -90) scale(-1 1)"/>
+  <path stroke="#77796e" stroke-dasharray="4 5" d="M250 10v396M30 75l440 220M470 75 30 295M100 70v276M400 70v276"/>
+  <path fill="#151615" stroke="#727369" d="m100 312 150-75 150 75-150 75Z"/>
+  <use xlink:href="#unit" y="144"/>
+  <use xlink:href="#unit" y="72"/>
+  <use xlink:href="#unit"/>
+  <path stroke="#71726c" d="m120 110 130-65 130 65-130 65Z"/>
+  <g transform="matrix(1 .5 -1 .5 250 110)" stroke="#ff8256" stroke-width="5">
+    <path d="m-23-20-22 20 22 20M23-20 45 0 23 20M9-30-9 30"/>
+  </g>
+  <path stroke="#d3d0c2" d="M39 56h10m-5-5v10m391 281h10m-5-5v10M32 185h10m-5-5v10M420 45h10m-5-5v10"/>
+</svg>

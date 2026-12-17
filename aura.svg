@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 480 300" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" color="#c2b6f3">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path opacity=".16" stroke-width="1" d="M0 24V0H24"/></pattern>
+  </defs>
+  <rect width="480" height="300" fill="#292638" stroke="none"/>
+  <rect width="480" height="300" fill="url(#grid)" stroke="none"/>
+  <path d="M19 24h10m-5-5v10m427-5h10m-5-5v10M19 276h10m-5-5v10m427-5h10m-5-5v10"/>
+  <circle cx="240" cy="150" r="116" stroke-dasharray="2 6"/>
+  <path d="M158 94H48m110 18H76m220 80h116m-116 19h144" stroke-dasharray="4 5"/>
+  <circle cx="48" cy="94" r="4"/><circle cx="440" cy="211" r="4"/>
+  <path fill="#292638" d="M230 131h124q18 0 18 18v55q0 18-18 18h-7v25l-33-25h-84q-18 0-18-18v-55q0-18 18-18Z"/>
+  <path fill="#292638" d="M125 63h141q18 0 18 18v70q0 18-18 18h-97l-36 28v-28h-8q-18 0-18-18V81q0-18 18-18Z"/>
+  <path stroke-width="4" d="M138 116h11m7-11v22m10-34v46m10-32v18m10-26v34m10-54v74m10-50v26m10-33v40m10-28v16m10-24v32m8-16h10"/>
+  <g fill="currentColor"><circle cx="296" cy="187" r="5"/><circle cx="316" cy="187" r="5"/><circle cx="336" cy="187" r="5"/></g>
+</svg>
